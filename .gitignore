@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+my_env/
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Project configuration
+.vscode/
+.idea/
+
+# Large datasets
+*.csv
+*.zip
+*.tar.gz
+
+# Trained models (Optional)
+#sentiment_analysis_model
+#vectorizer.pkl
+
